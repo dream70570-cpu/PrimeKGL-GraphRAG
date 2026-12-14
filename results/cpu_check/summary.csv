@@ -1,0 +1,2 @@
+model,seed,params,seconds,accuracy,macro_f1,macro_precision,macro_recall,macro_auc,top3_accuracy
+gtlm,11,167064,44.232537031173706,0.54,0.48780952380952386,0.4936666666666667,0.54,0.9148979591836734,0.67

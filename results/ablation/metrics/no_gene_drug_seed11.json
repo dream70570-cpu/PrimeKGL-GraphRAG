@@ -1,0 +1,86 @@
+{
+  "model": "no_gene_drug",
+  "seed": 11,
+  "metrics": {
+    "accuracy": 0.43,
+    "macro_f1": 0.37876190476190474,
+    "macro_precision": 0.3946666666666666,
+    "macro_recall": 0.43,
+    "macro_auc": 0.9179591836734694,
+    "top3_accuracy": 0.64
+  },
+  "params": 167064,
+  "seconds": 2.5012903213500977,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 2.894398736953735,
+      "val_accuracy": 0.33
+    },
+    {
+      "epoch": 2,
+      "loss": 2.4642396450042723,
+      "val_accuracy": 0.41
+    },
+    {
+      "epoch": 3,
+      "loss": 2.0441173791885374,
+      "val_accuracy": 0.4
+    },
+    {
+      "epoch": 4,
+      "loss": 1.9388744592666627,
+      "val_accuracy": 0.36
+    },
+    {
+      "epoch": 5,
+      "loss": 1.8063119888305663,
+      "val_accuracy": 0.37
+    },
+    {
+      "epoch": 6,
+      "loss": 1.7073306322097779,
+      "val_accuracy": 0.38
+    },
+    {
+      "epoch": 7,
+      "loss": 1.6427207231521606,
+      "val_accuracy": 0.37
+    },
+    {
+      "epoch": 8,
+      "loss": 1.5794031858444213,
+      "val_accuracy": 0.28
+    },
+    {
+      "epoch": 9,
+      "loss": 1.4996785879135133,
+      "val_accuracy": 0.22
+    },
+    {
+      "epoch": 10,
+      "loss": 1.4549448490142822,
+      "val_accuracy": 0.21
+    },
+    {
+      "epoch": 11,
+      "loss": 1.387068271636963,
+      "val_accuracy": 0.15
+    },
+    {
+      "epoch": 12,
+      "loss": 1.2948543787002564,
+      "val_accuracy": 0.21
+    },
+    {
+      "epoch": 13,
+      "loss": 1.2048951625823974,
+      "val_accuracy": 0.18
+    },
+    {
+      "epoch": 14,
+      "loss": 1.130516529083252,
+      "val_accuracy": 0.17
+    }
+  ]
+}

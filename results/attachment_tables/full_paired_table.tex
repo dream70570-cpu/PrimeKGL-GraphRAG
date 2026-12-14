@@ -1,0 +1,24 @@
+\begin{tabular}{llcccc}
+\toprule
+Baseline & Metric & $\Delta$ & 95\% CI & $t$-test $p$ & Wilcoxon Holm $p$ \\
+\midrule
+MLP & Accuracy & +25.20 & [+23.90, +26.40] & 4.63e-11 & 0.0117 \\
+MLP & Macro-F1 & +24.05 & [+22.84, +25.13] & 2.47e-11 & 0.0117 \\
+MLP & Macro-AUC & +10.42 & [+9.33, +11.50] & 2.26e-08 & 0.0117 \\
+XGBoost & Accuracy & +29.00 & [+27.10, +31.00] & 5.87e-10 & 0.0117 \\
+XGBoost & Macro-F1 & +27.19 & [+25.06, +29.24] & 1.98e-09 & 0.0117 \\
+XGBoost & Macro-AUC & +13.39 & [+12.93, +13.82] & 9.70e-13 & 0.0117 \\
+PrimeKGL & Accuracy & +9.80 & [+7.40, +12.20] & 3.50e-05 & 0.0117 \\
+PrimeKGL & Macro-F1 & +11.05 & [+8.07, +14.04] & 7.71e-05 & 0.0117 \\
+PrimeKGL & Macro-AUC & +2.37 & [+1.34, +3.56] & 3.47e-03 & 0.0117 \\
+GraphSAGE & Accuracy & +16.20 & [+14.10, +18.30] & 1.85e-07 & 0.0117 \\
+GraphSAGE & Macro-F1 & +14.79 & [+12.16, +17.45] & 2.50e-06 & 0.0117 \\
+GraphSAGE & Macro-AUC & +3.28 & [+2.70, +3.76] & 1.06e-06 & 0.0117 \\
+R-GCN & Accuracy & +16.40 & [+14.20, +18.60] & 2.43e-07 & 0.0117 \\
+R-GCN & Macro-F1 & +14.15 & [+11.85, +16.45] & 1.20e-06 & 0.0117 \\
+R-GCN & Macro-AUC & +2.22 & [+1.10, +3.30] & 4.69e-03 & 0.0117 \\
+GraphRAG & Accuracy & +23.00 & [+21.10, +25.00] & 4.59e-09 & 0.0117 \\
+GraphRAG & Macro-F1 & +22.88 & [+20.75, +24.94] & 9.12e-09 & 0.0117 \\
+GraphRAG & Macro-AUC & -1.60 & [-2.06, -1.17] & 9.07e-05 & 0.0117 \\
+\bottomrule
+\end{tabular}

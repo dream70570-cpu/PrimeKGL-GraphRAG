@@ -1,0 +1,6 @@
+﻿{
+  "nodes.csv.zip": {"size": 1936337, "sha256": "4b793ad93e072986fb1c3eef0a61de7af80ba85d84f6b6ae1d7ce4578f5aba54"},
+  "edges.csv.zip": {"size": 28927803, "sha256": "83bb79f357635588e23cac022da1b94bf7df33e8584f47a18a9a935f3b893005"},
+  "clinical_kg.npz": {"size": 39280, "sha256": "90dcb64dfd43298f53d4be9a2ac92236527c2bfa9312f627754911ad4cf269a9"},
+  "phenodx_benchmark.pkl": {"size": 1411449, "sha256": "6109b1192b41b01c176333b9d28259c908d1bcd0f78ccb5bbe504fce79e7c339"}
+}

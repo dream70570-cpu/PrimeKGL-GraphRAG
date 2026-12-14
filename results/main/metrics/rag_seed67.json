@@ -1,0 +1,15 @@
+{
+  "model": "rag",
+  "seed": 67,
+  "metrics": {
+    "accuracy": 0.31,
+    "macro_f1": 0.2711148459383753,
+    "macro_precision": 0.29191666666666666,
+    "macro_recall": 0.31,
+    "macro_auc": 0.9233673469387756,
+    "top3_accuracy": 0.62
+  },
+  "params": 0,
+  "seconds": 0.02222728729248047,
+  "history": []
+}

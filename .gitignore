@@ -1,0 +1,13 @@
+data/*.csv
+data/*.zip
+data/*.npz
+data/*.pkl
+data/*.parts/
+env/
+*.pt
+*.pth
+__pycache__/
+*.pyc
+results/predictions/
+results/**/predictions/
+.ipynb_checkpoints/

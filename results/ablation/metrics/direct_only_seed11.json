@@ -1,0 +1,106 @@
+{
+  "model": "direct_only",
+  "seed": 11,
+  "metrics": {
+    "accuracy": 0.53,
+    "macro_f1": 0.4717460317460318,
+    "macro_precision": 0.475047619047619,
+    "macro_recall": 0.53,
+    "macro_auc": 0.9280612244897961,
+    "top3_accuracy": 0.68
+  },
+  "params": 167064,
+  "seconds": 2.66079044342041,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 2.789681100845337,
+      "val_accuracy": 0.28
+    },
+    {
+      "epoch": 2,
+      "loss": 2.2785399913787843,
+      "val_accuracy": 0.34
+    },
+    {
+      "epoch": 3,
+      "loss": 1.9937748193740845,
+      "val_accuracy": 0.44
+    },
+    {
+      "epoch": 4,
+      "loss": 1.7839390516281128,
+      "val_accuracy": 0.44
+    },
+    {
+      "epoch": 5,
+      "loss": 1.7416807174682618,
+      "val_accuracy": 0.45
+    },
+    {
+      "epoch": 6,
+      "loss": 1.6649669647216796,
+      "val_accuracy": 0.46
+    },
+    {
+      "epoch": 7,
+      "loss": 1.6042178630828858,
+      "val_accuracy": 0.45
+    },
+    {
+      "epoch": 8,
+      "loss": 1.5523622512817383,
+      "val_accuracy": 0.44
+    },
+    {
+      "epoch": 9,
+      "loss": 1.4606637954711914,
+      "val_accuracy": 0.4
+    },
+    {
+      "epoch": 10,
+      "loss": 1.4309754610061645,
+      "val_accuracy": 0.4
+    },
+    {
+      "epoch": 11,
+      "loss": 1.3720026969909669,
+      "val_accuracy": 0.27
+    },
+    {
+      "epoch": 12,
+      "loss": 1.2838056802749633,
+      "val_accuracy": 0.22
+    },
+    {
+      "epoch": 13,
+      "loss": 1.2332254648208618,
+      "val_accuracy": 0.17
+    },
+    {
+      "epoch": 14,
+      "loss": 1.1537051558494569,
+      "val_accuracy": 0.11
+    },
+    {
+      "epoch": 15,
+      "loss": 1.1043112993240356,
+      "val_accuracy": 0.1
+    },
+    {
+      "epoch": 16,
+      "loss": 1.0716561198234558,
+      "val_accuracy": 0.05
+    },
+    {
+      "epoch": 17,
+      "loss": 1.0256229162216186,
+      "val_accuracy": 0.08
+    },
+    {
+      "epoch": 18,
+      "loss": 0.9965691924095154,
+      "val_accuracy": 0.05
+    }
+  ]
+}

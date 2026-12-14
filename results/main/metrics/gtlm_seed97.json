@@ -1,0 +1,106 @@
+{
+  "model": "gtlm",
+  "seed": 97,
+  "metrics": {
+    "accuracy": 0.59,
+    "macro_f1": 0.5547619047619048,
+    "macro_precision": 0.5846666666666667,
+    "macro_recall": 0.59,
+    "macro_auc": 0.8991836734693877,
+    "top3_accuracy": 0.7
+  },
+  "params": 167064,
+  "seconds": 3.374804735183716,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 2.8809221744537354,
+      "val_accuracy": 0.06
+    },
+    {
+      "epoch": 2,
+      "loss": 2.622437286376953,
+      "val_accuracy": 0.17
+    },
+    {
+      "epoch": 3,
+      "loss": 2.3233224868774416,
+      "val_accuracy": 0.33
+    },
+    {
+      "epoch": 4,
+      "loss": 2.0886292695999145,
+      "val_accuracy": 0.42
+    },
+    {
+      "epoch": 5,
+      "loss": 1.8916798114776612,
+      "val_accuracy": 0.43
+    },
+    {
+      "epoch": 6,
+      "loss": 1.818029522895813,
+      "val_accuracy": 0.46
+    },
+    {
+      "epoch": 7,
+      "loss": 1.7122945308685302,
+      "val_accuracy": 0.45
+    },
+    {
+      "epoch": 8,
+      "loss": 1.6664586544036866,
+      "val_accuracy": 0.43
+    },
+    {
+      "epoch": 9,
+      "loss": 1.6043277978897095,
+      "val_accuracy": 0.39
+    },
+    {
+      "epoch": 10,
+      "loss": 1.5639303207397461,
+      "val_accuracy": 0.39
+    },
+    {
+      "epoch": 11,
+      "loss": 1.499967622756958,
+      "val_accuracy": 0.38
+    },
+    {
+      "epoch": 12,
+      "loss": 1.4132502317428588,
+      "val_accuracy": 0.35
+    },
+    {
+      "epoch": 13,
+      "loss": 1.3715574264526367,
+      "val_accuracy": 0.3
+    },
+    {
+      "epoch": 14,
+      "loss": 1.3272969722747803,
+      "val_accuracy": 0.31
+    },
+    {
+      "epoch": 15,
+      "loss": 1.241789448261261,
+      "val_accuracy": 0.32
+    },
+    {
+      "epoch": 16,
+      "loss": 1.184444522857666,
+      "val_accuracy": 0.27
+    },
+    {
+      "epoch": 17,
+      "loss": 1.0975571274757385,
+      "val_accuracy": 0.25
+    },
+    {
+      "epoch": 18,
+      "loss": 1.054253304004669,
+      "val_accuracy": 0.19
+    }
+  ]
+}

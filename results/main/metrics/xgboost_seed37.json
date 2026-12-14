@@ -1,0 +1,15 @@
+{
+  "model": "xgboost",
+  "seed": 37,
+  "metrics": {
+    "accuracy": 0.25,
+    "macro_f1": 0.22808080808080805,
+    "macro_precision": 0.24341269841269841,
+    "macro_recall": 0.25,
+    "macro_auc": 0.7734693877551021,
+    "top3_accuracy": 0.46
+  },
+  "params": 12800,
+  "seconds": 2.148237705230713,
+  "history": []
+}
