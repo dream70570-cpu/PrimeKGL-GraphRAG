@@ -176,6 +176,7 @@ def make_pptx() -> None:
         p.font.size = Pt(size)
         p.font.bold = bold
         p.font.name = "Arial"
+        p.font.color.rgb = RGBColor(0x11, 0x11, 0x11)
         return shape
 
     def add_arrow(x1, y1, x2, y2, color="#333333"):
@@ -198,7 +199,7 @@ def make_pptx() -> None:
             "Baseline: R-GCN / GraphSAGE\nsame clinical KG, global message passing, pooled phenotype embeddings, softmax classifier",
             "#EFEFEF", "#5A5A5A", 9)
     add_box(6.8, 0.4, 6.2, 0.95,
-            "Evaluation: PrimeKG-PhenoDx proxy benchmark\n60 diseases x 40 patients, 64/16/20 split, 60% KG coverage, noise, 10 seeds",
+            "Evaluation: PrimeKG-PhenoDx proxy benchmark\n50 diseases x 10 patients, 60/20/20 split, 60% KG coverage, noise, 10 seeds",
             "#EFEFEF", "#5A5A5A", 9)
     add_arrow(2.45, 5.62, 3.0, 5.0, "#2F6DB3")
     add_arrow(2.45, 4.0, 3.0, 4.2, "#2E7D4F")
