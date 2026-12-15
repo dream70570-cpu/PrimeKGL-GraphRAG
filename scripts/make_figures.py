@@ -164,14 +164,23 @@ def cost_bubble() -> None:
     df = pd.read_csv(ROOT / "results" / "main" / "summary.csv")
     agg = df.groupby("model").agg(acc=("accuracy", "mean"), f1=("macro_f1", "mean"),
                                   sec=("seconds", "mean"), params=("params", "mean")).reset_index()
-    fig, ax = plt.subplots(figsize=(5.9, 3.4))
+    # Distinguishable colours + marker shapes for overlapping low-cost models.
+    cost_colors = {
+        "mlp": "#A6A6A6", "xgboost": "#4D4D4D", "primekgl": "#8E44AD",
+        "sage": "#2E8B57", "rgcn": "#1F5FA8", "rag": "#E69F00", "gtlm": "#C0392B",
+    }
+    cost_markers = {
+        "mlp": "o", "xgboost": "s", "primekgl": "D", "sage": "^",
+        "rgcn": "v", "rag": "P", "gtlm": "o",
+    }
+    fig, ax = plt.subplots(figsize=(6.1, 3.4))
     handles, labels = [], []
     for _, r in agg.iterrows():
         size = max(30, (r.params / 1000.0) * 8)
-        ax.scatter(max(r.sec, 0.01), r.f1 * 100, s=size, color=COLORS[r.model],
-                   alpha=0.75, edgecolor="white", linewidth=0.6)
-        handles.append(Line2D([0], [0], marker="o", linestyle="None",
-                              markerfacecolor=COLORS[r.model], markeredgecolor="white",
+        ax.scatter(max(r.sec, 0.01), r.f1 * 100, s=size, color=cost_colors[r.model],
+                   marker=cost_markers[r.model], alpha=0.68, edgecolor="white", linewidth=0.9)
+        handles.append(Line2D([0], [0], marker=cost_markers[r.model], linestyle="None",
+                              markerfacecolor=cost_colors[r.model], markeredgecolor="white",
                               markersize=6))
         labels.append(LABELS[r.model].replace("\n", " "))
     ax.set_xscale("log")
