@@ -9,6 +9,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from matplotlib.lines import Line2D
 
 ROOT = Path(__file__).resolve().parents[1]
 FIG = ROOT / "figures"
@@ -164,16 +165,22 @@ def cost_bubble() -> None:
     agg = df.groupby("model").agg(acc=("accuracy", "mean"), f1=("macro_f1", "mean"),
                                   sec=("seconds", "mean"), params=("params", "mean")).reset_index()
     fig, ax = plt.subplots(figsize=(5.9, 3.4))
+    handles, labels = [], []
     for _, r in agg.iterrows():
         size = max(30, (r.params / 1000.0) * 8)
         ax.scatter(max(r.sec, 0.01), r.f1 * 100, s=size, color=COLORS[r.model],
-                   alpha=0.75, edgecolor="white", linewidth=0.6, label=LABELS[r.model].replace("\n", " "))
+                   alpha=0.75, edgecolor="white", linewidth=0.6)
+        handles.append(Line2D([0], [0], marker="o", linestyle="None",
+                              markerfacecolor=COLORS[r.model], markeredgecolor="white",
+                              markersize=6))
+        labels.append(LABELS[r.model].replace("\n", " "))
     ax.set_xscale("log")
     ax.set_xlabel("Training time per seed (s, log scale)")
     ax.set_ylabel("Macro-F1 (%)")
     ax.set_ylim(0, 70)
     ax.grid(alpha=0.2)
-    ax.legend(frameon=False, fontsize=6.5, loc="lower right", ncol=2)
+    ax.legend(handles, labels, frameon=False, fontsize=6.2, loc="upper left", ncol=2,
+              handletextpad=0.2, columnspacing=0.6, borderaxespad=0.2)
     ax.set_title("Performance vs. training cost (bubble = #parameters)", fontsize=9)
     save(fig, "fig_cost")
 
